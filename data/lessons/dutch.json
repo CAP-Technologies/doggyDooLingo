@@ -1,0 +1,62 @@
+[
+  {
+    "id": "greetings",
+    "title": "Greetings",
+    "subtitle": "Say hallo to a new language",
+    "icon": "👋",
+    "color": "peach",
+    "exercises": [
+      { "type": "sentence", "prompt": "Translate: Good morning!", "answer": "Goedemorgen", "words": ["Goedemorgen", "Goedenavond", "Dank je"] },
+      { "type": "choice", "prompt": "How do you say “Hello” in Dutch?", "answer": "Hallo", "options": ["Tot ziens", "Hallo", "Alsjeblieft", "Goedemorgen"] },
+      { "type": "listening", "prompt": "Listen closely. What does Toby say?", "phrase": "Hoe gaat het?", "answer": "How are you?", "options": ["What is your name?", "How are you?", "See you tomorrow", "Good night"] }
+    ]
+  },
+  {
+    "id": "food",
+    "title": "Food & Drink",
+    "subtitle": "Order a little something",
+    "icon": "🥐",
+    "color": "yellow",
+    "exercises": [
+      { "type": "sentence", "prompt": "Translate: Water, please.", "answer": "Water alstublieft", "words": ["Water", "alstublieft", "de", "hond"] },
+      { "type": "choice", "prompt": "What is “bread” in Dutch?", "answer": "Brood", "options": ["Melk", "Brood", "Kaas", "Appel"] },
+      { "type": "listening", "prompt": "Listen closely. What would you like?", "phrase": "Ik wil graag koffie", "answer": "I would like coffee", "options": ["I would like coffee", "I am drinking water", "Where is the bread?", "The coffee is hot"] }
+    ]
+  },
+  {
+    "id": "everyday",
+    "title": "Everyday Phrases",
+    "subtitle": "Little words, big confidence",
+    "icon": "💬",
+    "color": "lilac",
+    "exercises": [
+      { "type": "sentence", "prompt": "Translate: Thank you very much.", "answer": "Heel erg bedankt", "words": ["Heel", "erg", "bedankt", "morgen"] },
+      { "type": "choice", "prompt": "What does “Geen probleem” mean?", "answer": "No problem", "options": ["Good morning", "Excuse me", "No problem", "I understand"] },
+      { "type": "listening", "prompt": "Listen closely. What does this mean?", "phrase": "Ik begrijp het niet", "answer": "I don't understand", "options": ["I don't understand", "I am ready", "I like it", "I am looking for it"] }
+    ]
+  },
+  {
+    "id": "travel",
+    "title": "Travel",
+    "subtitle": "Your next adventure awaits",
+    "icon": "🚲",
+    "color": "mint",
+    "exercises": [
+      { "type": "sentence", "prompt": "Translate: Where is the station?", "answer": "Waar is het station", "words": ["Waar", "is", "het", "station", "morgen"] },
+      { "type": "choice", "prompt": "How do you say “left” in Dutch?", "answer": "Links", "options": ["Rechts", "Links", "Rechtdoor", "Terug"] },
+      { "type": "listening", "prompt": "Listen closely. Where are we going?", "phrase": "Naar het vliegveld", "answer": "To the airport", "options": ["To the airport", "To the hotel", "To the station", "To the city center"] }
+    ]
+  },
+  {
+    "id": "numbers",
+    "title": "Numbers",
+    "subtitle": "Count on your new skills",
+    "icon": "🔢",
+    "color": "blue",
+    "exercises": [
+      { "type": "sentence", "prompt": "Translate: I have two dogs.", "answer": "Ik heb twee honden", "words": ["Ik", "heb", "twee", "honden", "katten"] },
+      { "type": "choice", "prompt": "What number is “acht”?", "answer": "Eight", "options": ["Six", "Seven", "Eight", "Nine"] },
+      { "type": "listening", "prompt": "Listen closely. How many apples?", "phrase": "Drie appels, alstublieft", "answer": "Three apples, please", "options": ["Two apples, please", "Three apples, please", "Four oranges, please", "One apple, please"] }
+    ]
+  }
+]

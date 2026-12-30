@@ -1,0 +1,38 @@
+[
+  {
+    "id": "salutations",
+    "title": "Les salutations",
+    "subtitle": "A warm bonjour to begin",
+    "icon": "👋",
+    "color": "peach",
+    "exercises": [
+      { "type": "sentence", "prompt": "Translate: Good morning!", "answer": "Bonjour", "words": ["Bonjour", "Bonsoir", "Merci"] },
+      { "type": "choice", "prompt": "How do you say “Hello” in French?", "answer": "Salut", "options": ["Au revoir", "Salut", "Merci", "Pardon"] },
+      { "type": "listening", "prompt": "Listen closely. What does Toby say?", "phrase": "Comment ça va ?", "answer": "How are you?", "options": ["How are you?", "What's your name?", "See you soon", "Good evening"] }
+    ]
+  },
+  {
+    "id": "au-cafe",
+    "title": "Au café",
+    "subtitle": "A tiny taste of France",
+    "icon": "🥐",
+    "color": "yellow",
+    "exercises": [
+      { "type": "sentence", "prompt": "Translate: Water, please.", "answer": "De l'eau, s'il vous plaît", "words": ["De", "l'eau,", "s'il", "vous", "plaît", "merci"] },
+      { "type": "choice", "prompt": "What is “bread” in French?", "answer": "Le pain", "options": ["Le lait", "Le pain", "Le fromage", "La pomme"] },
+      { "type": "listening", "prompt": "Listen closely. What would you like?", "phrase": "Je voudrais un café", "answer": "I would like a coffee", "options": ["I would like a coffee", "I am drinking water", "Where is the bread?", "The coffee is hot"] }
+    ]
+  },
+  {
+    "id": "en-route",
+    "title": "En route",
+    "subtitle": "Find your way with confidence",
+    "icon": "🗼",
+    "color": "mint",
+    "exercises": [
+      { "type": "sentence", "prompt": "Translate: Where is the station?", "answer": "Où est la gare", "words": ["Où", "est", "la", "gare", "bonjour"] },
+      { "type": "choice", "prompt": "How do you say “left” in French?", "answer": "À gauche", "options": ["À droite", "À gauche", "Tout droit", "Derrière"] },
+      { "type": "listening", "prompt": "Listen closely. Where are we going?", "phrase": "À l'aéroport", "answer": "To the airport", "options": ["To the airport", "To the hotel", "To the station", "To the city center"] }
+    ]
+  }
+]
